@@ -97,57 +97,64 @@ const projects: Record<string, Project> = {
   },
 
   lolosaurios: {
-    title: "LOLOSAURIOS",
-    subtitle: "La Nueva Tertulia",
-    category: "Programa digital · YouTube",
-    client: "José Luis Larraín",
-    description: "Una idea que se convirtió en un programa y una comunidad digital.",
-    intro:
-      "Lolosaurios es un programa de conversación y entretenimiento que recupera el espíritu de la tertulia: cuatro participantes, distintas miradas y conversaciones sobre cultura, actualidad y experiencias de vida.",
+  title: "LOLOSAURIOS",
+  subtitle: "La Nueva Tertulia",
+  category: "Programa digital · YouTube · Instagram",
+  client: "José Luis Larraín",
+  description:
+    "Una idea que se convirtió en un programa, una audiencia y una comunidad digital en crecimiento.",
 
-    videoId: "8638BE6Uumg",
+  intro:
+    "Lolosaurios es un programa de conversación y entretenimiento que recupera el espíritu de la tertulia: cuatro participantes, distintas miradas y conversaciones sobre cultura, actualidad, historia y experiencias de vida. Un formato audiovisual desarrollado desde cero, con identidad propia y una estrategia de distribución multiplataforma.",
 
-    challenge:
-      "El punto de partida fue una idea sencilla: reunir a cuatro personas para conversar semanalmente. El desafío era convertir esa premisa en un programa con identidad propia y construir una presencia digital capaz de conectar con una audiencia adulta.",
+  videoId: "8638BE6Uumg",
 
-    solution:
-      "Dekaelo Media desarrolló toda la identidad audiovisual del programa: identidad gráfica, selección musical, intro, cortinas y cierre, tratamiento de imagen y color, dirección audiovisual, montaje y ritmo narrativo. También asumió la edición y postproducción de los episodios, además de la gestión de los canales de YouTube e Instagram, incluyendo adaptación, preparación y publicación de contenidos.",
+  challenge:
+    "El punto de partida fue una idea sencilla: reunir a cuatro personas para conversar sobre distintos temas y recuperar el espíritu de la tertulia. El desafío era transformar esa idea en un programa con identidad propia, desarrollar un formato atractivo y construir una audiencia digital mediante contenidos de larga duración y piezas audiovisuales adaptadas a distintas plataformas.",
 
-    result:
-      "En poco más de tres meses, el proyecto alcanzó 217.426 visualizaciones orgánicas en YouTube, 29.400 horas de reproducción y 16.000 seguidores en Instagram. El canal llegó a 2.757 suscriptores con 14 episodios publicados. Cifras al 22 de octubre de 2026.",
+  solution:
+    "Dekaelo Media desarrolló el proyecto desde cero, definiendo su identidad audiovisual y estructura de producción. El trabajo incluyó identidad gráfica, selección musical, intro, cortinas y cierre, dirección audiovisual, tratamiento de imagen y color, montaje, ritmo narrativo, edición y postproducción de los episodios. Además, desarrolló y ejecutó la estrategia de contenidos digitales, incluyendo gestión de los canales de YouTube e Instagram, adaptación de fragmentos, creación de reels, optimización de publicaciones, análisis de métricas y seguimiento del crecimiento de audiencia.",
 
-    valueTitle: "De una idea a una presencia digital.",
-    valueDescription:
-      "El proyecto muestra cómo una idea puede transformarse en un programa reconocible, con identidad audiovisual consistente, publicaciones periódicas y una comunidad que encuentra en YouTube e Instagram nuevos espacios para seguir la conversación.",
+  result:
+    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 306.000 visualizaciones acumuladas en YouTube, alcanzó más de 35.000 horas de reproducción y superó los 3.100 suscriptores. En Instagram, la comunidad creció hasta superar los 20.400 seguidores. El proyecto también acumuló más de 1,45 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
 
-    stats: [
-      ["217,4K", "vistas en YouTube"],
-      ["29,4K", "horas de reproducción"],
-      ["16.000", "seguidores en Instagram"],
-      ["2.757", "suscriptores en YouTube"],
-      ["14", "episodios publicados"],
-      ["3", "meses desde el lanzamiento"],
-    ],
+  valueTitle: "De una idea a una plataforma de comunicación.",
+  valueDescription:
+    "Lolosaurios demuestra cómo una idea puede transformarse en un formato audiovisual reconocible, desarrollar una comunidad y construir una presencia multiplataforma. El proyecto combina contenido de larga duración, distribución digital y piezas audiovisuales diseñadas para ampliar el alcance, conectar con nuevas audiencias y generar oportunidades de integración para marcas.",
 
-    capabilities: [
-      "Dirección audiovisual",
-      "Identidad gráfica y audiovisual",
-      "Selección musical, intro, cortinas y cierre",
-      "Tratamiento de imagen y color",
-      "Edición, montaje y ritmo narrativo",
-      "Postproducción",
-      "Gestión de canales de YouTube e Instagram",
-      "Adaptación y publicación de contenidos",
-    ],
+  stats: [
+    ["306,8K+", "visualizaciones en YouTube"],
+    ["35.038", "horas de reproducción"],
+    ["20.400+", "seguidores en Instagram"],
+    ["3.100+", "suscriptores en YouTube"],
+    ["1,45M+", "impresiones de miniaturas"],
+    ["4+", "meses desde el lanzamiento"],
+  ],
 
-    hero: "/projects/lolosaurios/hero.png",
+  capabilities: [
+    "Desarrollo integral del formato",
+    "Dirección audiovisual",
+    "Identidad gráfica y audiovisual",
+    "Selección musical, intro, cortinas y cierre",
+    "Tratamiento de imagen y color",
+    "Edición, montaje y ritmo narrativo",
+    "Postproducción audiovisual",
+    "Estrategia de contenidos digitales",
+    "Gestión de canales de YouTube e Instagram",
+    "Adaptación y distribución multiplataforma",
+    "Creación y edición de reels",
+    "Análisis de métricas y crecimiento de audiencia",
+    "Desarrollo de materiales de presentación comercial",
+  ],
 
-    images: [
-      "/projects/lolosaurios/01.png",
-      "/projects/lolosaurios/02.png",
-      "/projects/lolosaurios/03.png",
-    ],
-  },
+  hero: "/projects/lolosaurios/hero.png",
+
+  images: [
+    "/projects/lolosaurios/01.png",
+    "/projects/lolosaurios/02.png",
+    "/projects/lolosaurios/03.png",
+  ],
+},
 
   "futbol-y-parrilla": {
     title: "FÚTBOL Y PARRILLA",
