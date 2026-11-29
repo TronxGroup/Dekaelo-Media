@@ -116,7 +116,7 @@ const projects: Record<string, Project> = {
     "Dekaelo Media desarrolló el proyecto desde cero, definiendo su identidad audiovisual y estructura de producción. El trabajo incluyó identidad gráfica, selección musical, intro, cortinas y cierre, dirección audiovisual, tratamiento de imagen y color, montaje, ritmo narrativo, edición y postproducción de los episodios. Además, desarrolló y ejecutó la estrategia de contenidos digitales, incluyendo gestión de los canales de YouTube e Instagram, adaptación de fragmentos, creación de reels, optimización de publicaciones, análisis de métricas y seguimiento del crecimiento de audiencia.",
 
   result:
-    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 306.000 visualizaciones acumuladas en YouTube, alcanzó más de 35.000 horas de reproducción y superó los 3.100 suscriptores. En Instagram, la comunidad creció hasta superar los 20.400 seguidores. El proyecto también acumuló más de 1,45 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
+    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 341.100 visualizaciones acumuladas en YouTube, alcanzó más de 38.800 horas de reproducción y superó los 3.450 suscriptores. En Instagram, la comunidad creció hasta superar los 43.100 seguidores. El proyecto también acumuló más de 1,59 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
 
   valueTitle: "De una idea a una plataforma de comunicación.",
   valueDescription:
