@@ -123,11 +123,11 @@ const projects: Record<string, Project> = {
     "Lolosaurios demuestra cómo una idea puede transformarse en un formato audiovisual reconocible, desarrollar una comunidad y construir una presencia multiplataforma. El proyecto combina contenido de larga duración, distribución digital y piezas audiovisuales diseñadas para ampliar el alcance, conectar con nuevas audiencias y generar oportunidades de integración para marcas.",
 
   stats: [
-    ["306,8K+", "visualizaciones en YouTube"],
-    ["35.038", "horas de reproducción"],
-    ["20.400+", "seguidores en Instagram"],
-    ["3.100+", "suscriptores en YouTube"],
-    ["1,45M+", "impresiones de miniaturas"],
+    ["341,1 K+", "visualizaciones en YouTube"],
+    ["38.8 k", "horas de reproducción"],
+    ["43.000+", "seguidores en Instagram"],
+    ["3.470+", "suscriptores en YouTube"],
+    ["1,59M+", "impresiones de miniaturas"],
     ["4+", "meses desde el lanzamiento"],
   ],
 
