@@ -10,10 +10,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dekaelo Media | Productora Audiovisual y Contenido Digital",
+    absolute: "Dekaelo Media | Desarrollo, Producción y Dirección Audiovisual",
   },
   description:
-    "Productora audiovisual en Santiago de Chile. Creamos videos corporativos y comerciales, fotografía profesional, contenido para redes sociales, vodcasts y programas para YouTube.",
+    "Desarrollamos, producimos y dirigimos proyectos audiovisuales para empresas, marcas e instituciones. Programas digitales, comunicación corporativa, vodcasts y producción de contenidos en Santiago de Chile.",
   alternates: { canonical: "/" },
 };
 
@@ -37,7 +37,7 @@ const milestones = [
   { value: "2013", label: "Produciendo contenido audiovisual" },
   { value: "+10 años", label: "De experiencia en dirección y producción" },
   { value: "70+ episodios realizados", label: "Programas, vodcasts y series audiovisuales para marcas e instituciones." },
-  { value: "360°", label: "De la idea a la postproducción" },
+  { value: "360°", label: "Desarrollo, producción, dirección y postproducción" },
 ];
 
 const packs = [
@@ -143,12 +143,9 @@ const clientLogos = [
 ];
 
 const services = [
-  "Programas y series para YouTube",
-  "Videos corporativos y comerciales",
-  "Contenido vertical para plataformas digitales",
-  "Fotografía para empresas y marcas",
-  "Podcasts y vodcasts",
-  "Dirección creativa, producción y postproducción",
+  "Programas, vodcasts y contenido digital",
+  "Comunicación corporativa y contenidos internos",
+  "Dirección, producción y postproducción audiovisual",
 ];
 
 /* ============================================================
@@ -177,7 +174,7 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-10 md:flex-row md:items-end">
             <div>
               <p className="mb-5 text-[10px] uppercase tracking-[0.32em] text-white/65">
-                Productora boutique de contenido audiovisual · Desde 2013
+                Desarrollo · Producción · Dirección audiovisual · Desde 2013
               </p>
               <h1 className="max-w-6xl text-[clamp(2.8rem,7.5vw,7.5rem)] font-medium leading-[0.88] tracking-[-0.06em]">
                 Tienes una idea.
@@ -220,7 +217,7 @@ export default function Home() {
           <div className="md:col-span-7">
             <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Dekaelo Media</p>
             <h2 className="mt-5 text-[clamp(2.5rem,5.5vw,5.5rem)] font-medium leading-[0.94] tracking-[-0.06em]">
-              Producción audiovisual <span className="text-white/35">con ideas, criterio y experiencia.</span>
+              Contenido audiovisual <span className="text-white/35">con estrategia, criterio y experiencia.</span>
             </h2>
           </div>
           <div className="md:col-span-4 md:col-start-9">
@@ -232,6 +229,54 @@ export default function Home() {
             <Link href="/quienes-somos" className="mt-6 inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.2em] text-white/65 transition hover:text-white">
               Conocer Dekaelo <ArrowUpRight className="h-4 w-4" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* QUÉ HACEMOS Y CÓMO NOS INVOLUCRAMOS */}
+      <section className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-10 md:grid-cols-12">
+            <div className="md:col-span-5">
+              <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Qué hacemos</p>
+              <h2 className="mt-5 text-[clamp(2.5rem,5vw,5rem)] font-medium leading-[0.94] tracking-[-0.06em]">
+                No solo producimos piezas. <span className="text-white/35">Desarrollamos proyectos.</span>
+              </h2>
+            </div>
+            <div className="md:col-span-6 md:col-start-7">
+              <p className="text-base leading-relaxed text-white/55 md:text-lg">
+                Nos involucramos en la definición del contenido, el diseño del formato,
+                la planificación de la producción y la dirección audiovisual. Podemos
+                ejecutar una necesidad puntual o acompañar proyectos que requieren
+                continuidad, coordinación y una línea editorial consistente.
+              </p>
+              <div className="mt-9 grid gap-6 sm:grid-cols-2">
+                <div className="border-t border-white/15 pt-4">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#f51b24]">01 · Desarrollo</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/55">
+                    Concepto, objetivos, formato, enfoque editorial y planificación.
+                  </p>
+                </div>
+                <div className="border-t border-white/15 pt-4">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#f51b24]">02 · Producción</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/55">
+                    Coordinación, equipo técnico, grabación y dirección en terreno o estudio.
+                  </p>
+                </div>
+                <div className="border-t border-white/15 pt-4">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#f51b24]">03 · Postproducción</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/55">
+                    Edición, sonido, color, motion graphics y versiones para cada canal.
+                  </p>
+                </div>
+                <div className="border-t border-white/15 pt-4">
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#f51b24]">04 · Continuidad</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/55">
+                    Calendarios, entregas, contenidos derivados y acompañamiento del proyecto.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -263,101 +308,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* OFERTA DE FIN DE AÑO + PACKS */}
-      <section id="packs-empresas" className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-14 border-y border-white/10 bg-white/[0.025] px-6 py-8 md:px-10 md:py-10">
-            <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Campaña especial · Fin de año 2026</p>
-            <div className="mt-5 grid gap-6 md:grid-cols-2 md:items-end">
-              <h2 className="max-w-2xl text-4xl font-medium leading-[0.95] tracking-[-0.055em] md:text-6xl">
-                Cierra el año mostrando lo mejor de tu empresa.
-              </h2>
-              <div>
-                <p className="max-w-xl text-sm leading-relaxed text-white/60 md:text-base">
-                  Reserva una producción audiovisual profesional con valores
-                  especiales de fin de año. Videos corporativos, contenido
-                  vertical y fotografía para empresas y marcas.
-                </p>
-                <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-white/45">
-                  Reserva hasta el 31 de diciembre de 2026 · Cupos sujetos a disponibilidad
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mb-12 grid gap-6 md:grid-cols-2 md:items-end">
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Producción audiovisual para empresas</p>
-              <h2 className="mt-4 text-[clamp(2.7rem,5vw,5rem)] font-medium leading-[0.93] tracking-[-0.06em]">
-                Tu empresa tiene <span className="text-white/35">una historia que contar.</span>
-              </h2>
-            </div>
-            <p className="max-w-xl text-sm leading-relaxed text-white/45 md:justify-self-end md:text-base">
-              Una jornada de producción puede convertirse en un video principal,
-              piezas verticales y fotografías para tu sitio web, redes sociales
-              y comunicación comercial.
-            </p>
-          </div>
-
-          <div className="grid gap-5 lg:grid-cols-3">
-            {packs.map((pack, index) => (
-              <article key={pack.name} className={`relative flex flex-col border p-6 md:p-8 ${pack.featured ? "border-[#f51b24]/70 bg-white/[0.045]" : "border-white/15"}`}>
-                {pack.featured && (
-                  <span className="mb-5 inline-flex w-fit border border-[#f51b24]/60 px-3 py-1 text-[9px] uppercase tracking-[0.2em] text-[#f51b24]">Recomendado</span>
-                )}
-                <p className="text-[10px] uppercase tracking-[0.25em] text-white/35">Pack 0{index + 1}</p>
-                <h3 className="mt-3 text-2xl font-medium tracking-[-0.04em]">{pack.name}</h3>
-                <div className="mt-7">
-                  <p className="text-3xl font-medium tracking-[-0.05em] md:text-4xl">{pack.price}</p>
-                  <p className="mt-2 text-[10px] uppercase tracking-[0.16em] text-white/35">+ IVA</p>
-                </div>
-                <p className="mt-6 min-h-[64px] text-sm leading-relaxed text-white/45">{pack.description}</p>
-                <p className="mt-5 border-y border-white/10 py-4 text-[10px] uppercase tracking-[0.16em] text-white/55">{pack.duration}</p>
-                <ul className="mt-2 flex-1">
-                  {pack.items.map((item) => (
-                    <li key={item} className="flex items-start gap-3 border-b border-white/10 py-3.5">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#f51b24]" />
-                      <span className="text-sm leading-relaxed text-white/70">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <a
-                  href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hola, vi el Pack ${pack.name} de Dekaelo Media y quiero cotizar una producción audiovisual para mi empresa.`)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`mt-7 inline-flex items-center justify-between gap-4 border px-5 py-4 text-[10px] uppercase tracking-[0.18em] transition ${pack.featured ? "border-[#f51b24] bg-[#f51b24] text-white hover:bg-transparent" : "border-white/20 text-white/75 hover:border-[#f51b24] hover:bg-[#f51b24] hover:text-white"}`}
-                >
-                  Cotizar este pack <ArrowUpRight className="h-4 w-4" />
-                </a>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-10 grid gap-6 border-t border-white/10 pt-7 md:grid-cols-2">
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-[#f51b24]">Producción profesional</p>
-              <p className="mt-3 text-sm leading-relaxed text-white/50">
-                Grabaciones con cámaras profesionales Sony FX30 o Sony FX3,
-                según los requerimientos del proyecto, iluminación y equipo
-                audiovisual de apoyo.
-              </p>
-            </div>
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-[#f51b24]">Condiciones</p>
-              <p className="mt-3 text-xs leading-relaxed text-white/40">
-                Valores netos más IVA. Oferta válida para reservas realizadas
-                hasta el 31 de diciembre de 2026. Packs para una locación en
-                Santiago y coordinación previa. Incluyen hasta dos rondas de
-                ajustes. No incluyen locución profesional, actores, modelos,
-                arriendo de locaciones, publicación ni administración de redes
-                sociales. Dron sujeto a permisos, normativa y clima. Extras se
-                cotizan por separado.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* REEL */}
       <section className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
@@ -369,7 +319,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-white/40 md:text-right">
-              Una muestra de nuestros vodcasts, programas y proyectos audiovisuales. Producciones como Nos Une, Lolosaurios, Creando Líderes para Asia, Breaking Industrial y Fútbol y Parrilla reflejan nuestra experiencia creando contenidos para marcas, empresas e instituciones.
+              Una muestra de proyectos desarrollados para empresas, marcas e instituciones. Desde programas y vodcasts hasta contenidos corporativos, series y formatos digitales.
             </p>
           </div>
           <div className="relative aspect-video overflow-hidden bg-white/5">
@@ -498,7 +448,7 @@ export default function Home() {
           <div>
             <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Servicios</p>
             <h2 className="mt-4 text-4xl font-medium tracking-[-0.04em] md:text-5xl">
-              Una idea. <span className="text-white/35">Muchos formatos.</span>
+              Capacidades para <span className="text-white/35">cada etapa del proyecto.</span>
             </h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-white/40">
               Desarrollamos y producimos proyectos audiovisuales a la medida
@@ -542,13 +492,108 @@ export default function Home() {
         </div>
       </section>
 
+      {/* PRODUCCIONES POR ENCARGO Y PACKS */}
+      <section id="packs-empresas" className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-14 border-y border-white/10 bg-white/[0.025] px-6 py-8 md:px-10 md:py-10">
+            <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Campaña especial · Fin de año 2026</p>
+            <div className="mt-5 grid gap-6 md:grid-cols-2 md:items-end">
+              <h2 className="max-w-2xl text-4xl font-medium leading-[0.95] tracking-[-0.055em] md:text-6xl">
+                Cierra el año mostrando lo mejor de tu empresa.
+              </h2>
+              <div>
+                <p className="max-w-xl text-sm leading-relaxed text-white/60 md:text-base">
+                  Reserva una producción audiovisual profesional con valores
+                  especiales de fin de año. Videos corporativos, contenido
+                  vertical y fotografía para empresas y marcas.
+                </p>
+                <p className="mt-5 text-[10px] uppercase tracking-[0.2em] text-white/45">
+                  Reserva hasta el 31 de diciembre de 2026 · Cupos sujetos a disponibilidad
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mb-12 grid gap-6 md:grid-cols-2 md:items-end">
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Producción audiovisual por encargo</p>
+              <h2 className="mt-4 text-[clamp(2.7rem,5vw,5rem)] font-medium leading-[0.93] tracking-[-0.06em]">
+                Producciones concretas. <span className="text-white/35">Resultados bien ejecutados.</span>
+              </h2>
+            </div>
+            <p className="max-w-xl text-sm leading-relaxed text-white/45 md:justify-self-end md:text-base">
+              Una jornada de producción puede convertirse en un video principal,
+              piezas verticales y fotografías para tu sitio web, redes sociales
+              y comunicación comercial.
+            </p>
+          </div>
+
+          <div className="grid gap-5 lg:grid-cols-3">
+            {packs.map((pack, index) => (
+              <article key={pack.name} className={`relative flex flex-col border p-6 md:p-8 ${pack.featured ? "border-[#f51b24]/70 bg-white/[0.045]" : "border-white/15"}`}>
+                {pack.featured && (
+                  <span className="mb-5 inline-flex w-fit border border-[#f51b24]/60 px-3 py-1 text-[9px] uppercase tracking-[0.2em] text-[#f51b24]">Recomendado</span>
+                )}
+                <p className="text-[10px] uppercase tracking-[0.25em] text-white/35">Pack 0{index + 1}</p>
+                <h3 className="mt-3 text-2xl font-medium tracking-[-0.04em]">{pack.name}</h3>
+                <div className="mt-7">
+                  <p className="text-3xl font-medium tracking-[-0.05em] md:text-4xl">{pack.price}</p>
+                  <p className="mt-2 text-[10px] uppercase tracking-[0.16em] text-white/35">+ IVA</p>
+                </div>
+                <p className="mt-6 min-h-[64px] text-sm leading-relaxed text-white/45">{pack.description}</p>
+                <p className="mt-5 border-y border-white/10 py-4 text-[10px] uppercase tracking-[0.16em] text-white/55">{pack.duration}</p>
+                <ul className="mt-2 flex-1">
+                  {pack.items.map((item) => (
+                    <li key={item} className="flex items-start gap-3 border-b border-white/10 py-3.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#f51b24]" />
+                      <span className="text-sm leading-relaxed text-white/70">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hola, vi el Pack ${pack.name} de Dekaelo Media y quiero cotizar una producción audiovisual para mi empresa.`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`mt-7 inline-flex items-center justify-between gap-4 border px-5 py-4 text-[10px] uppercase tracking-[0.18em] transition ${pack.featured ? "border-[#f51b24] bg-[#f51b24] text-white hover:bg-transparent" : "border-white/20 text-white/75 hover:border-[#f51b24] hover:bg-[#f51b24] hover:text-white"}`}
+                >
+                  Cotizar este pack <ArrowUpRight className="h-4 w-4" />
+                </a>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-10 grid gap-6 border-t border-white/10 pt-7 md:grid-cols-2">
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-[#f51b24]">Producción profesional</p>
+              <p className="mt-3 text-sm leading-relaxed text-white/50">
+                Grabaciones con cámaras profesionales Sony FX30 o Sony FX3,
+                según los requerimientos del proyecto, iluminación y equipo
+                audiovisual de apoyo.
+              </p>
+            </div>
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.25em] text-[#f51b24]">Condiciones</p>
+              <p className="mt-3 text-xs leading-relaxed text-white/40">
+                Valores netos más IVA. Oferta válida para reservas realizadas
+                hasta el 31 de diciembre de 2026. Packs para una locación en
+                Santiago y coordinación previa. Incluyen hasta dos rondas de
+                ajustes. No incluyen locución profesional, actores, modelos,
+                arriendo de locaciones, publicación ni administración de redes
+                sociales. Dron sujeto a permisos, normativa y clima. Extras se
+                cotizan por separado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CONTACTO FINAL */}
       <section className="relative overflow-hidden border-t border-white/10 px-5 py-24 md:px-10 md:py-36">
         <div className="absolute right-[-10%] top-1/2 h-[450px] w-[450px] -translate-y-1/2 rounded-full bg-[#f51b24]/10 blur-[150px]" />
         <div className="relative mx-auto max-w-6xl">
           <p className="text-[10px] uppercase tracking-[0.32em] text-[#f51b24]">Hablemos</p>
           <h2 className="mt-7 max-w-5xl text-[clamp(3rem,7vw,7rem)] font-medium leading-[0.9] tracking-[-0.06em]">
-            ¿Tienes una <span className="text-white/35">idea en mente?</span>
+            ¿Qué proyecto <span className="text-white/35">necesitas desarrollar?</span>
           </h2>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-white/40 md:text-lg">
             Cuéntanos qué necesitas producir. Conversemos sobre tu idea y
@@ -563,7 +608,7 @@ export default function Home() {
             </Link>
           </div>
           <p className="mt-5 text-[10px] uppercase tracking-[0.18em] text-white/25">
-            Dekaelo Media · Productora audiovisual independiente · Desde 2013
+            Dekaelo Media · Desarrollo, producción y dirección audiovisual · Desde 2013
           </p>
         </div>
       </section>
