@@ -116,18 +116,18 @@ const projects: Record<string, Project> = {
     "Dekaelo Media desarrolló el proyecto desde cero, definiendo su identidad audiovisual y estructura de producción. El trabajo incluyó identidad gráfica, selección musical, intro, cortinas y cierre, dirección audiovisual, tratamiento de imagen y color, montaje, ritmo narrativo, edición y postproducción de los episodios. Además, desarrolló y ejecutó la estrategia de contenidos digitales, incluyendo gestión de los canales de YouTube e Instagram, adaptación de fragmentos, creación de reels, optimización de publicaciones, análisis de métricas y seguimiento del crecimiento de audiencia.",
 
   result:
-    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 341.100 visualizaciones acumuladas en YouTube, alcanzó más de 38.800 horas de reproducción y superó los 3.480 suscriptores. En Instagram, la comunidad creció hasta superar los 43.100 seguidores. El proyecto también acumuló más de 1,59 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
+    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 355.100 visualizaciones acumuladas en YouTube, alcanzó más de 41.400 horas de reproducción y superó los 4.115 suscriptores. En Instagram, la comunidad creció hasta superar los 44.800 seguidores. El proyecto también acumuló más de 1,64 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
 
   valueTitle: "De una idea a una plataforma de comunicación.",
   valueDescription:
     "Lolosaurios demuestra cómo una idea puede transformarse en un formato audiovisual reconocible, desarrollar una comunidad y construir una presencia multiplataforma. El proyecto combina contenido de larga duración, distribución digital y piezas audiovisuales diseñadas para ampliar el alcance, conectar con nuevas audiencias y generar oportunidades de integración para marcas.",
 
   stats: [
-    ["341,1 K+", "visualizaciones en YouTube"],
-    ["38.8 k", "horas de reproducción"],
-    ["43.000+", "seguidores en Instagram"],
-    ["3.480+", "suscriptores en YouTube"],
-    ["1,59M+", "impresiones de miniaturas"],
+    ["355,1 K+", "visualizaciones en YouTube"],
+    ["41.4 k", "horas de reproducción"],
+    ["44.800+", "seguidores en Instagram"],
+    ["4.115+", "suscriptores en YouTube"],
+    ["1,64M+", "impresiones de miniaturas"],
     ["4+", "meses desde el lanzamiento"],
   ],
 
