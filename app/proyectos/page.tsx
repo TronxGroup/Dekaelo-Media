@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -9,7 +10,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-// WhatsApp: número en formato internacional, sin "+" ni espacios.
+// WhatsApp: reemplazar por el número real, sin "+" ni espacios.
 const WHATSAPP_NUMBER = "569XXXXXXXX";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hola, vi los proyectos de Dekaelo Media y quiero conversar sobre una idea.",
@@ -24,8 +25,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Categorías iguales a las del home y de cada página de proyecto.
-// "highlight" muestra la cifra más fuerte de cada caso en su tarjeta.
 const projects = [
   {
     slug: "bice",
@@ -67,6 +66,19 @@ const projects = [
     highlight: ["24", "episodios en 15 meses"],
     image: "/projects/creando-lideres-asia/hero.png",
   },
+
+  // PRÓXIMO PROYECTO
+  // Para agregar otro proyecto, copia esta estructura,
+  // completa sus datos y elimina los comentarios.
+  //
+  // {
+  //   slug: "nuevo-proyecto",
+  //   title: "NOMBRE DEL PROYECTO",
+  //   category: "Categoría · Especialidad",
+  //   client: "Nombre del cliente",
+  //   highlight: ["", ""],
+  //   image: "/projects/nuevo-proyecto/hero.png",
+  // },
 ];
 
 export default function ProjectsPage() {
@@ -122,13 +134,11 @@ export default function ProjectsPage() {
         id="proyectos"
         className="mx-auto grid max-w-7xl scroll-mt-28 grid-cols-1 gap-x-6 gap-y-20 md:grid-cols-2 md:gap-y-24"
       >
-        {projects.map((project, index) => (
+        {projects.map((project) => (
           <Link
             href={`/proyectos/${project.slug}`}
             key={project.slug}
-            className={`group ${
-              index === projects.length - 1 ? "md:col-span-2" : ""
-            }`}
+            className="group"
           >
             {/* IMAGEN */}
 
@@ -137,11 +147,7 @@ export default function ProjectsPage() {
                 src={project.image}
                 alt={`${project.title} — ${project.category}, producción de Dekaelo Media para ${project.client}`}
                 fill
-                sizes={
-                  index === projects.length - 1
-                    ? "100vw"
-                    : "(max-width: 768px) 100vw, 50vw"
-                }
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover transition duration-700 ease-out group-hover:scale-[1.035]"
               />
 
@@ -173,6 +179,7 @@ export default function ProjectsPage() {
                 <p className="text-xl font-medium tracking-[-0.03em] md:text-2xl">
                   {project.highlight[0]}
                 </p>
+
                 <p className="mt-1 text-[10px] uppercase tracking-[0.14em] text-white/35">
                   {project.highlight[1]}
                 </p>
@@ -199,11 +206,11 @@ export default function ProjectsPage() {
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/45 md:text-lg">
               Aportamos dirección creativa, identidad visual y sonora,
-              selección musical, realización, edición y postproducción. También podemos
-              encargarnos de la gestión y publicación de contenidos
-              digitales. Nos involucramos en lo necesario para que cada
-              proyecto tenga una propuesta audiovisual coherente y
-              profesional.
+              selección musical, realización, edición y postproducción.
+              También podemos encargarnos de la gestión y publicación de
+              contenidos digitales. Nos involucramos en lo necesario para
+              que cada proyecto tenga una propuesta audiovisual coherente
+              y profesional.
             </p>
           </div>
         </div>
