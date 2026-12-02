@@ -39,7 +39,7 @@ const projects = [
     title: "LOLOSAURIOS",
     category: "Programa digital · YouTube",
     client: "José Luis Larraín",
-    highlight: ["217K", "vistas en 3 meses"],
+    highlight: ["355K", "vistas en 3 meses"],
     image: "/projects/lolosaurios/hero.png",
   },
   {
@@ -47,7 +47,7 @@ const projects = [
     title: "FÚTBOL Y PARRILLA",
     category: "Deporte · Entretenimiento",
     client: "Ian Mac-Niven",
-    highlight: ["~318K", "vistas en 4 episodios"],
+    highlight: ["~318K", "vistas en los primeros 4 episodios"],
     image: "/projects/futbol-y-parrilla/hero.png",
   },
   {
