@@ -10,8 +10,8 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-// WhatsApp: reemplazar por el número real, sin "+" ni espacios.
-const WHATSAPP_NUMBER = "569XXXXXXXX";
+// WhatsApp: número internacional, sin "+" ni espacios.
+const WHATSAPP_NUMBER = "56954100680";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hola, vi los proyectos de Dekaelo Media y quiero conversar sobre una idea.",
 )}`;
@@ -37,9 +37,11 @@ const projects = [
   {
     slug: "lolosaurios",
     title: "LOLOSAURIOS",
-    category: "Programa digital · YouTube",
+    category: "Programa digital · YouTube e Instagram",
     client: "José Luis Larraín",
-    highlight: ["355K", "vistas en 3 meses"],
+    highlight: ["1,79 M", "visualizaciones en Instagram · últimos 30 días"],
+    detail:
+      "YouTube: 349.619 visualizaciones acumuladas y 3.553 suscriptores. Instagram: 44,5 mil seguidores.",
     image: "/projects/lolosaurios/hero.png",
   },
   {
@@ -161,7 +163,7 @@ export default function ProjectsPage() {
             {/* INFORMACIÓN */}
 
             <div className="mt-5 flex justify-between gap-6">
-              <div>
+              <div className="min-w-0">
                 <h2 className="text-xl font-medium tracking-[-0.025em] md:text-2xl">
                   {project.title}
                 </h2>
@@ -173,6 +175,12 @@ export default function ProjectsPage() {
                 <p className="mt-2 text-[10px] uppercase tracking-[0.16em] text-white/20">
                   Cliente · {project.client}
                 </p>
+
+                {"detail" in project && project.detail && (
+                  <p className="mt-3 max-w-md text-[11px] leading-relaxed text-white/40">
+                    {project.detail}
+                  </p>
+                )}
               </div>
 
               <div className="shrink-0 text-right">
@@ -180,7 +188,7 @@ export default function ProjectsPage() {
                   {project.highlight[0]}
                 </p>
 
-                <p className="mt-1 text-[10px] uppercase tracking-[0.14em] text-white/35">
+                <p className="mt-1 max-w-[145px] text-[10px] uppercase leading-relaxed tracking-[0.12em] text-white/35">
                   {project.highlight[1]}
                 </p>
               </div>
