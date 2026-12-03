@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -10,16 +11,8 @@ import {
   MessageCircle,
 } from "lucide-react";
 
-/* ============================================================
-   CONFIGURACIÓN — EDITAR AQUÍ
-============================================================ */
-
-// WhatsApp: número en formato internacional, sin "+" ni espacios.
+// WhatsApp: número internacional, sin "+" ni espacios.
 const WHATSAPP_NUMBER = "569XXXXXXXX";
-
-/* ============================================================
-   TIPOS
-============================================================ */
 
 type Project = {
   title: string;
@@ -37,13 +30,18 @@ type Project = {
   stats: [string, string][];
   capabilities: string[];
   ranking?: [string, string, string][];
+  socialMetrics?: {
+    period: string;
+    youtube: [string, string][];
+    instagram: [string, string][];
+    youtubeAudience: string[];
+    instagramAudience: string[];
+    milestone: string;
+    note: string;
+  };
   hero: string;
   images: string[];
 };
-
-/* ============================================================
-   PROYECTOS
-============================================================ */
 
 const projects: Record<string, Project> = {
   bice: {
@@ -54,28 +52,21 @@ const projects: Record<string, Project> = {
     description: "Conversaciones que conectan a toda una organización.",
     intro:
       "Nos Une es una serie audiovisual de comunicación interna que acompaña la integración entre BICECORP y Grupo Security, acercando a sus equipos a través de conversaciones con sus principales protagonistas.",
-
     videoId: "2r11AjLM1oM",
-
     challenge:
       "Acompañar el proceso de integración entre BICECORP y Grupo Security mediante un contenido cercano, capaz de conectar a la alta administración con una comunidad de más de 6.000 colaboradores.",
-
     solution:
       "Dekaelo Media estuvo a cargo de la dirección creativa y realización audiovisual de la serie. Desarrolló su identidad visual y sonora, la selección musical, las piezas de apertura y cierre, el tratamiento de imagen y color, y el lenguaje de edición. También realizó las grabaciones y la postproducción de los episodios.",
-
     result:
       "Una serie audiovisual con identidad propia y continuidad de producción durante 2024, 2025 y 2026, concebida como un canal de comunicación interna para una organización de más de 6.000 colaboradores.",
-
     valueTitle: "Comunicación interna a escala.",
     valueDescription:
       "Un espacio audiovisual que permite acercar a los equipos a sus líderes, transmitir mensajes institucionales y acompañar procesos importantes de transformación organizacional.",
-
     stats: [
       ["6.000+", "colaboradores"],
       ["14+", "episodios producidos"],
       ["2024–2026", "producción continua"],
     ],
-
     capabilities: [
       "Dirección creativa y audiovisual",
       "Identidad visual y sonora",
@@ -86,9 +77,7 @@ const projects: Record<string, Project> = {
       "Edición y montaje",
       "Postproducción",
     ],
-
     hero: "/projects/bice/hero.png",
-
     images: [
       "/projects/bice/01.png",
       "/projects/bice/02.png",
@@ -97,64 +86,86 @@ const projects: Record<string, Project> = {
   },
 
   lolosaurios: {
-  title: "LOLOSAURIOS",
-  subtitle: "La Nueva Tertulia",
-  category: "Programa digital · YouTube · Instagram",
-  client: "José Luis Larraín",
-  description:
-    "Una idea que se convirtió en un programa, una audiencia y una comunidad digital en crecimiento.",
-
-  intro:
-    "Lolosaurios es un programa de conversación y entretenimiento que recupera el espíritu de la tertulia: cuatro participantes, distintas miradas y conversaciones sobre cultura, actualidad, historia y experiencias de vida. Un formato audiovisual desarrollado desde cero, con identidad propia y una estrategia de distribución multiplataforma.",
-
-  videoId: "8638BE6Uumg",
-
-  challenge:
-    "El punto de partida fue una idea sencilla: reunir a cuatro personas para conversar sobre distintos temas y recuperar el espíritu de la tertulia. El desafío era transformar esa idea en un programa con identidad propia, desarrollar un formato atractivo y construir una audiencia digital mediante contenidos de larga duración y piezas audiovisuales adaptadas a distintas plataformas.",
-
-  solution:
-    "Dekaelo Media desarrolló el proyecto desde cero, definiendo su identidad audiovisual y estructura de producción. El trabajo incluyó identidad gráfica, selección musical, intro, cortinas y cierre, dirección audiovisual, tratamiento de imagen y color, montaje, ritmo narrativo, edición y postproducción de los episodios. Además, desarrolló y ejecutó la estrategia de contenidos digitales, incluyendo gestión de los canales de YouTube e Instagram, adaptación de fragmentos, creación de reels, optimización de publicaciones, análisis de métricas y seguimiento del crecimiento de audiencia.",
-
-  result:
-    "En poco más de cuatro meses desde su lanzamiento, Lolosaurios superó las 355.100 visualizaciones acumuladas en YouTube, alcanzó más de 41.400 horas de reproducción y superó los 4.115 suscriptores. En Instagram, la comunidad creció hasta superar los 44.800 seguidores. El proyecto también acumuló más de 1,64 millones de impresiones de miniaturas en YouTube, consolidando una presencia digital en crecimiento y nuevas oportunidades de colaboración con marcas.",
-
-  valueTitle: "De una idea a una plataforma de comunicación.",
-  valueDescription:
-    "Lolosaurios demuestra cómo una idea puede transformarse en un formato audiovisual reconocible, desarrollar una comunidad y construir una presencia multiplataforma. El proyecto combina contenido de larga duración, distribución digital y piezas audiovisuales diseñadas para ampliar el alcance, conectar con nuevas audiencias y generar oportunidades de integración para marcas.",
-
-  stats: [
-    ["355,1 K+", "visualizaciones en YouTube"],
-    ["41.4 k", "horas de reproducción"],
-    ["44.800+", "seguidores en Instagram"],
-    ["4.115+", "suscriptores en YouTube"],
-    ["1,64M+", "impresiones de miniaturas"],
-    ["4+", "meses desde el lanzamiento"],
-  ],
-
-  capabilities: [
-    "Desarrollo integral del formato",
-    "Dirección audiovisual",
-    "Identidad gráfica y audiovisual",
-    "Selección musical, intro, cortinas y cierre",
-    "Tratamiento de imagen y color",
-    "Edición, montaje y ritmo narrativo",
-    "Postproducción audiovisual",
-    "Estrategia de contenidos digitales",
-    "Gestión de canales de YouTube e Instagram",
-    "Adaptación y distribución multiplataforma",
-    "Creación y edición de reels",
-    "Análisis de métricas y crecimiento de audiencia",
-    "Desarrollo de materiales de presentación comercial",
-  ],
-
-  hero: "/projects/lolosaurios/hero.png",
-
-  images: [
-    "/projects/lolosaurios/01.png",
-    "/projects/lolosaurios/02.png",
-    "/projects/lolosaurios/03.png",
-  ],
-},
+    title: "LOLOSAURIOS",
+    subtitle: "La Nueva Tertulia",
+    category: "Programa digital · YouTube · Instagram",
+    client: "José Luis Larraín",
+    description:
+      "Una idea que se convirtió en un programa, una audiencia y una comunidad digital en crecimiento.",
+    intro:
+      "Lolosaurios es un programa de conversación y entretenimiento que recupera el espíritu de la tertulia: cuatro participantes, distintas miradas y conversaciones sobre cultura, actualidad, historia y experiencias de vida. Un formato audiovisual desarrollado desde cero, con identidad propia y una estrategia de distribución multiplataforma.",
+    videoId: "8638BE6Uumg",
+    challenge:
+      "El punto de partida fue una idea sencilla: reunir a cuatro personas para conversar sobre distintos temas y recuperar el espíritu de la tertulia. El desafío era transformar esa idea en un programa con identidad propia, desarrollar un formato atractivo y construir una audiencia digital mediante contenidos de larga duración y piezas audiovisuales adaptadas a distintas plataformas.",
+    solution:
+      "Dekaelo Media desarrolló el proyecto desde cero, definiendo su identidad audiovisual y estructura de producción. El trabajo incluyó identidad gráfica, selección musical, intro, cortinas y cierre, dirección audiovisual, tratamiento de imagen y color, montaje, ritmo narrativo, edición y postproducción de los episodios. Además, desarrolló y ejecutó la estrategia de contenidos digitales, incluyendo gestión de los canales de YouTube e Instagram, adaptación de fragmentos, creación de reels, optimización de publicaciones, análisis de métricas y seguimiento del crecimiento de audiencia.",
+    result:
+      "Al 29 de noviembre de 2026, Lolosaurios acumulaba 349.619 visualizaciones, 40.387 horas de reproducción y 3.553 suscriptores en YouTube. En los últimos 28 días sumó 111.946 visualizaciones y 639 nuevos suscriptores. En Instagram alcanzó 1,79 millones de visualizaciones y 113 mil interacciones durante los últimos 30 días, con una comunidad de 44,5 mil seguidores. Uno de sus Reels superó el millón de visualizaciones.",
+    valueTitle: "De una idea a una plataforma de comunicación.",
+    valueDescription:
+      "Lolosaurios demuestra cómo una idea puede transformarse en un formato audiovisual reconocible, desarrollar una comunidad y construir una presencia multiplataforma. El proyecto combina contenido de larga duración, distribución digital y piezas audiovisuales diseñadas para ampliar el alcance, conectar con nuevas audiencias y generar oportunidades de integración para marcas.",
+    stats: [
+      ["349.619", "visualizaciones acumuladas en YouTube"],
+      ["40.387", "horas de reproducción en YouTube"],
+      ["3.553", "suscriptores en YouTube"],
+      ["1,79 M", "visualizaciones en Instagram · últimos 30 días"],
+      ["113 mil", "interacciones en Instagram · últimos 30 días"],
+      ["44,5 mil", "seguidores actuales en Instagram"],
+    ],
+    socialMetrics: {
+      period:
+        "YouTube acumulado entre el 12 de julio y el 29 de noviembre de 2026. Métricas recientes: últimos 28 días en YouTube (2 al 29 de noviembre) y últimos 30 días en Instagram.",
+      youtube: [
+        ["1,6 M", "impresiones acumuladas"],
+        ["111.946", "visualizaciones · últimos 28 días"],
+        ["8.726,7", "horas de reproducción · últimos 28 días"],
+        ["639", "nuevos suscriptores · últimos 28 días"],
+        ["6,1%", "tasa de clics en impresiones"],
+        ["41,1 mil", "espectadores únicos · últimos 28 días"],
+      ],
+      instagram: [
+        ["998.141", "cuentas alcanzadas"],
+        ["69.775", "cuentas con interacciones"],
+        ["21.184", "visitas al perfil"],
+        ["896", "toques en el enlace externo"],
+      ],
+      youtubeAudience: [
+        "86,8% de las visualizaciones provino de Chile.",
+        "89,4% de la audiencia fue masculina.",
+        "85,7% de las visualizaciones correspondió a personas de 45 años o más.",
+        "51,2% del tiempo de reproducción ocurrió en televisores.",
+      ],
+      instagramAudience: [
+        "94% de las visualizaciones provino de personas que no siguen la cuenta.",
+        "99,4% de las visualizaciones correspondió a Reels.",
+      ],
+      milestone:
+        "Uno de los Reels de Lolosaurios superó el millón de visualizaciones.",
+      note:
+        "Fuentes: YouTube Studio, canal Lolosaurios; estadísticas de Instagram de @lolosaurios.chile. Cifras orgánicas, sin publicidad pagada. Las visualizaciones no equivalen a personas únicas.",
+    },
+    capabilities: [
+      "Desarrollo integral del formato",
+      "Dirección audiovisual",
+      "Identidad gráfica y audiovisual",
+      "Selección musical, intro, cortinas y cierre",
+      "Tratamiento de imagen y color",
+      "Edición, montaje y ritmo narrativo",
+      "Postproducción audiovisual",
+      "Estrategia de contenidos digitales",
+      "Gestión de canales de YouTube e Instagram",
+      "Adaptación y distribución multiplataforma",
+      "Creación y edición de reels",
+      "Análisis de métricas y crecimiento de audiencia",
+      "Desarrollo de materiales de presentación comercial",
+    ],
+    hero: "/projects/lolosaurios/hero.png",
+    images: [
+      "/projects/lolosaurios/01.png",
+      "/projects/lolosaurios/02.png",
+      "/projects/lolosaurios/03.png",
+    ],
+  },
 
   "futbol-y-parrilla": {
     title: "FÚTBOL Y PARRILLA",
@@ -164,28 +175,21 @@ const projects: Record<string, Project> = {
     description: "Historias, fútbol y conversación alrededor de la mesa.",
     intro:
       "Un programa que reúne fútbol, historias y conversación alrededor de una mesa, conectando a referentes del deporte con una audiencia digital.",
-
     videoId: "PLSfbZU_asQ",
-
     challenge:
       "Llevar una propuesta de conversación sobre fútbol chileno a una producción audiovisual atractiva, con referentes históricos del deporte y una puesta en escena adecuada para plataformas digitales.",
-
     solution:
       "Dekaelo Media estuvo a cargo de la dirección y realización audiovisual de los primeros cuatro episodios. El trabajo incluyó el registro, la dirección de las grabaciones, el tratamiento visual, el montaje, el ritmo narrativo y la postproducción.",
-
     result:
       "Los primeros cuatro episodios producidos por Dekaelo alcanzaron aproximadamente 318 mil visualizaciones en conjunto, dentro de una serie de 43 capítulos.",
-
     valueTitle: "Contenido que encuentra a su audiencia.",
     valueDescription:
       "Una producción audiovisual pensada para llevar las historias y conversaciones del deporte a una audiencia digital, con una puesta en escena y un tratamiento editorial propios.",
-
     stats: [
       ["4", "episodios producidos por Dekaelo"],
       ["43", "episodios del proyecto"],
       ["~318K", "vistas en los primeros cuatro"],
     ],
-
     capabilities: [
       "Dirección audiovisual",
       "Dirección de grabación",
@@ -194,16 +198,13 @@ const projects: Record<string, Project> = {
       "Ritmo narrativo",
       "Postproducción",
     ],
-
     ranking: [
       ["1", "162.460", "1°"],
       ["2", "53.170", "6°"],
       ["3", "35.705", "12°"],
       ["4", "66.265", "3°"],
     ],
-
     hero: "/projects/futbol-y-parrilla/hero.png",
-
     images: [
       "/projects/futbol-y-parrilla/01.png",
       "/projects/futbol-y-parrilla/02.png",
@@ -219,27 +220,20 @@ const projects: Record<string, Project> = {
     description: "Conversaciones que abren oportunidades en la industria.",
     intro:
       "Un espacio de conversación dedicado a innovación, tecnología e industria, que reúne a invitados relevantes para abordar los cambios y desafíos del sector.",
-
     videoId: "2G7oKXKjPl8",
-
     challenge:
       "Generar conversaciones con representantes de la industria, la innovación y el emprendimiento, creando un espacio para compartir conocimientos y acercar a distintos actores del sector.",
-
     solution:
       "Dekaelo Media estuvo a cargo de la dirección creativa y realización audiovisual de la serie. Desarrolló la identidad visual y sonora, la selección musical y los elementos gráficos, además de dirigir las grabaciones y realizar el montaje, tratamiento de imagen y sonido y postproducción de los ocho episodios.",
-
     result:
       "Ocho episodios producidos y más de 16 empresas invitadas. El cliente valoró especialmente las relaciones comerciales que pudo desarrollar a partir de las conversaciones y los vínculos establecidos con los invitados del programa.",
-
     valueTitle: "El contenido también puede generar negocios.",
     valueDescription:
       "En proyectos B2B, una conversación bien planteada puede ser mucho más que una pieza de comunicación: puede convertirse en una oportunidad para acercarse a potenciales clientes, conocer actores relevantes y construir relaciones comerciales dentro de una industria.",
-
     stats: [
       ["8", "episodios producidos"],
       ["16+", "empresas invitadas"],
     ],
-
     capabilities: [
       "Dirección creativa y audiovisual",
       "Identidad visual y sonora",
@@ -249,9 +243,7 @@ const projects: Record<string, Project> = {
       "Tratamiento de imagen y sonido",
       "Postproducción",
     ],
-
     hero: "/projects/break-industrial/hero.png",
-
     images: [
       "/projects/break-industrial/01.png",
       "/projects/break-industrial/02.png",
@@ -267,28 +259,21 @@ const projects: Record<string, Project> = {
     description: "Conversaciones que conectan con Asia.",
     intro:
       "Una serie de entrevistas y conversaciones con empresarios, diplomáticos y líderes internacionales, enfocada en las oportunidades comerciales y las relaciones entre Chile y Asia.",
-
     videoId: "byTylGKp-uI",
-
     challenge:
       "Dar visibilidad a las actividades y conversaciones de la Cámara de Comercio Asia Pacífico, fortaleciendo su presencia digital y acercando sus contenidos a empresarios y líderes interesados en las relaciones comerciales entre Chile y Asia.",
-
     solution:
       "Dekaelo Media estuvo a cargo de la dirección y realización audiovisual de la serie durante quince meses. El trabajo incluyó la dirección de las grabaciones, el tratamiento visual y sonoro, el montaje y la postproducción de las entrevistas a empresarios, diplomáticos y líderes internacionales.",
-
     result:
       "24 episodios producidos, más de 15 meses de continuidad y más de 50 nuevos socios incorporados durante el período de emisión.",
-
     valueTitle: "Visibilidad y continuidad institucional.",
     valueDescription:
       "Una serie audiovisual que permitió dar espacio a las voces de distintos líderes, mantener una presencia comunicacional sostenida y acompañar los objetivos de vinculación de la Cámara.",
-
     stats: [
       ["24", "episodios producidos"],
       ["+15", "meses de continuidad"],
       ["+50", "nuevos socios"],
     ],
-
     capabilities: [
       "Dirección audiovisual",
       "Dirección de grabación",
@@ -296,9 +281,7 @@ const projects: Record<string, Project> = {
       "Edición y montaje",
       "Postproducción",
     ],
-
     hero: "/projects/creando-lideres-asia/hero.png",
-
     images: [
       "/projects/creando-lideres-asia/01.png",
       "/projects/creando-lideres-asia/02.png",
@@ -307,19 +290,9 @@ const projects: Record<string, Project> = {
   },
 };
 
-/* ============================================================
-   STATIC PARAMS
-============================================================ */
-
 export function generateStaticParams() {
-  return Object.keys(projects).map((slug) => ({
-    slug,
-  }));
+  return Object.keys(projects).map((slug) => ({ slug }));
 }
-
-/* ============================================================
-   METADATA DINÁMICA
-============================================================ */
 
 export async function generateMetadata({
   params,
@@ -331,19 +304,14 @@ export async function generateMetadata({
   if (!project) {
     return {
       title: "Proyecto no encontrado | Dekaelo Media",
-      robots: {
-        index: false,
-        follow: false,
-      },
+      robots: { index: false, follow: false },
     };
   }
 
   return {
     title: `${project.title} | Proyectos Dekaelo Media`,
     description: `${project.description} ${project.category}. Conoce el trabajo de dirección creativa y producción audiovisual de Dekaelo Media.`,
-    alternates: {
-      canonical: `/proyectos/${params.slug}`,
-    },
+    alternates: { canonical: `/proyectos/${params.slug}` },
     openGraph: {
       type: "website",
       title: `${project.title} | Dekaelo Media`,
@@ -367,10 +335,6 @@ export async function generateMetadata({
   };
 }
 
-/* ============================================================
-   PÁGINA DEL PROYECTO
-============================================================ */
-
 export default function ProjectPage({
   params,
 }: {
@@ -382,9 +346,6 @@ export default function ProjectPage({
     notFound();
   }
 
-  const capabilities = project.capabilities;
-
-  // Siguiente proyecto (vuelve al primero al llegar al final).
   const slugs = Object.keys(projects);
   const nextSlug = slugs[(slugs.indexOf(params.slug) + 1) % slugs.length];
   const nextProject = projects[nextSlug];
@@ -398,9 +359,7 @@ export default function ProjectPage({
       id="top"
       className="min-h-screen bg-[#050505] text-white selection:bg-white selection:text-black"
     >
-      {/* =====================================================
-          HERO
-      ====================================================== */}
+      {/* HERO */}
 
       <section className="relative pt-36 md:pt-44">
         <div className="px-5 md:px-10">
@@ -455,9 +414,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          INTRODUCCIÓN
-      ====================================================== */}
+      {/* INTRODUCCIÓN */}
 
       <section
         id="proyecto"
@@ -482,9 +439,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          VIDEO
-      ====================================================== */}
+      {/* VIDEO */}
 
       <section className="px-5 py-24 md:px-10 md:py-32">
         <div className="mx-auto max-w-7xl">
@@ -517,9 +472,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          RESULTADOS
-      ====================================================== */}
+      {/* RESULTADOS PRINCIPALES */}
 
       <section className="border-y border-white/10 px-5 py-12 md:px-10 md:py-16">
         <div
@@ -541,9 +494,127 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          RANKING — FÚTBOL Y PARRILLA
-      ====================================================== */}
+      {/* MÉTRICAS DE YOUTUBE E INSTAGRAM — SOLO LOLOSAURIOS */}
+
+      {project.socialMetrics && (
+        <section className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-12 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.3em] text-[#f51b24]">
+                  Resultados y alcance digital
+                </p>
+
+                <h2 className="mt-4 text-3xl font-medium tracking-[-0.04em] md:text-5xl">
+                  Una comunidad que crece en YouTube e Instagram.
+                </h2>
+              </div>
+
+              <p className="max-w-md text-xs leading-relaxed text-white/35 md:text-right">
+                {project.socialMetrics.period}
+              </p>
+            </div>
+
+            <div className="grid gap-10 lg:grid-cols-2">
+              {/* YOUTUBE */}
+
+              <div className="border border-white/10 bg-white/[0.025] p-5 md:p-7">
+                <div className="flex items-center justify-between border-b border-white/15 pb-4">
+                  <h3 className="text-2xl font-medium">YouTube</h3>
+
+                  <span className="text-[9px] uppercase tracking-[0.2em] text-white/35">
+                    Canal Lolosaurios
+                  </span>
+                </div>
+
+                <div className="mt-6 grid grid-cols-2 gap-5 sm:grid-cols-3">
+                  {project.socialMetrics.youtube.map(([number, label]) => (
+                    <div key={`${number}-${label}`}>
+                      <p className="text-2xl font-semibold tracking-[-0.04em] text-[#e6b64d] md:text-3xl">
+                        {number}
+                      </p>
+
+                      <p className="mt-2 text-[10px] leading-relaxed text-white/45">
+                        {label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-8 border-t border-white/10 pt-6">
+                  <p className="mb-4 text-[9px] uppercase tracking-[0.2em] text-white/35">
+                    Audiencia
+                  </p>
+
+                  <ul className="space-y-3">
+                    {project.socialMetrics.youtubeAudience.map((item) => (
+                      <li
+                        key={item}
+                        className="border-l-2 border-[#e6b64d] pl-3 text-xs leading-relaxed text-white/60"
+                      >
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              {/* INSTAGRAM */}
+
+              <div className="border border-white/10 bg-white/[0.025] p-5 md:p-7">
+                <div className="flex items-center justify-between border-b border-white/15 pb-4">
+                  <h3 className="text-2xl font-medium">Instagram</h3>
+
+                  <span className="text-[9px] uppercase tracking-[0.2em] text-white/35">
+                    @lolosaurios.chile
+                  </span>
+                </div>
+
+                <div className="mt-6 grid grid-cols-2 gap-5">
+                  {project.socialMetrics.instagram.map(([number, label]) => (
+                    <div key={`${number}-${label}`}>
+                      <p className="text-2xl font-semibold tracking-[-0.04em] text-[#e6b64d] md:text-3xl">
+                        {number}
+                      </p>
+
+                      <p className="mt-2 text-[10px] leading-relaxed text-white/45">
+                        {label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-8 grid gap-3 sm:grid-cols-2">
+                  {project.socialMetrics.instagramAudience.map((item) => (
+                    <div
+                      key={item}
+                      className="border-l-2 border-[#f51b24] bg-white/[0.04] p-4 text-xs leading-relaxed text-white/65"
+                    >
+                      {item}
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-5 bg-white/[0.06] p-5">
+                  <p className="text-[9px] uppercase tracking-[0.2em] text-[#e6b64d]">
+                    Hito de contenido
+                  </p>
+
+                  <p className="mt-2 text-sm leading-relaxed text-white/75">
+                    {project.socialMetrics.milestone}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p className="mt-6 text-[9px] leading-relaxed text-white/30">
+              {project.socialMetrics.note}
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* RANKING — FÚTBOL Y PARRILLA */}
 
       {project.ranking && (
         <section className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
@@ -588,9 +659,7 @@ export default function ProjectPage({
         </section>
       )}
 
-      {/* =====================================================
-          EL TRABAJO DE DEKAELO
-      ====================================================== */}
+      {/* EL TRABAJO DE DEKAELO */}
 
       <section className="px-5 py-24 md:px-10 md:py-36">
         <div className="mx-auto max-w-7xl">
@@ -614,8 +683,6 @@ export default function ProjectPage({
           </div>
 
           <div className="grid gap-y-20 md:grid-cols-12 md:gap-y-28">
-            {/* DESAFÍO */}
-
             <div className="md:col-span-4">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#f51b24]">
                 01
@@ -632,8 +699,6 @@ export default function ProjectPage({
               </p>
             </div>
 
-            {/* TRABAJO */}
-
             <div className="md:col-span-4">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#f51b24]">
                 02
@@ -649,8 +714,6 @@ export default function ProjectPage({
                 {project.solution}
               </p>
             </div>
-
-            {/* RESULTADO */}
 
             <div className="md:col-span-4">
               <p className="text-[10px] uppercase tracking-[0.3em] text-[#f51b24]">
@@ -671,9 +734,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          VALOR PARA EL CLIENTE
-      ====================================================== */}
+      {/* VALOR PARA EL CLIENTE */}
 
       <section className="border-y border-white/10 bg-[#0a0a0a] px-5 py-24 md:px-10 md:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-12">
@@ -699,9 +760,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          CAPACIDADES
-      ====================================================== */}
+      {/* CAPACIDADES */}
 
       <section className="border-b border-white/10 px-5 py-20 md:px-10 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-12">
@@ -722,7 +781,7 @@ export default function ProjectPage({
 
           <div className="md:col-span-7 md:col-start-6">
             <div className="grid border-t border-white/10 md:grid-cols-2">
-              {capabilities.map((item, index) => (
+              {project.capabilities.map((item, index) => (
                 <div
                   key={item}
                   className="border-b border-white/10 py-5 text-sm text-white/65 md:pr-8"
@@ -739,9 +798,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          GALERÍA
-      ====================================================== */}
+      {/* GALERÍA */}
 
       <section className="px-5 py-24 md:px-10 md:py-36">
         <div className="mx-auto max-w-7xl">
@@ -776,9 +833,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          SIGUIENTE PROYECTO
-      ====================================================== */}
+      {/* SIGUIENTE PROYECTO */}
 
       <section className="border-t border-white/10">
         <Link
@@ -817,9 +872,7 @@ export default function ProjectPage({
         </Link>
       </section>
 
-      {/* =====================================================
-          CTA FINAL
-      ====================================================== */}
+      {/* CTA FINAL */}
 
       <section className="border-t border-white/10 px-5 py-28 md:px-10 md:py-36">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 md:flex-row md:items-end md:justify-between">
@@ -831,9 +884,7 @@ export default function ProjectPage({
             <h2 className="max-w-4xl text-[clamp(3rem,7vw,6rem)] font-medium leading-[0.88] tracking-[-0.06em]">
               ¿Quieres un
               <br />
-              <span className="text-white/35">
-                proyecto así?
-              </span>
+              <span className="text-white/35">proyecto así?</span>
             </h2>
 
             <p className="mt-8 max-w-xl text-base leading-relaxed text-white/45 md:text-lg">
@@ -845,7 +896,9 @@ export default function ProjectPage({
 
           <div className="flex shrink-0 flex-col gap-3">
             <a
-              href={whatsappUrl}
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                `Hola, vi el proyecto ${project.title} en el sitio de Dekaelo Media y quiero conversar sobre algo similar.`,
+              )}`}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-between gap-8 border border-[#f51b24] bg-[#f51b24] px-6 py-5 text-[10px] uppercase tracking-[0.2em] transition hover:bg-transparent"
@@ -865,9 +918,7 @@ export default function ProjectPage({
         </div>
       </section>
 
-      {/* =====================================================
-          VOLVER ARRIBA
-      ====================================================== */}
+      {/* VOLVER ARRIBA */}
 
       <div className="border-t border-white/10 px-5 py-8 md:px-10">
         <div className="mx-auto max-w-7xl">
